@@ -34,3 +34,42 @@
     Empty Nodes:                            26  
 
 ./uge_check.py -u johndoe33 (displays information on John Doe)
+
+    Job information for johndoe33.    Total Jobs: 2
+
+    Node name                                         Used Cores  Total Cores       
+    --------------------------------------------------------------------------------
+    long@d16copt001.crc.nd.edu                                32  32                  
+    Jobs on node: 1
+        Job ID              Job Name            Num Cores       
+         11111                  Job                  32                  
+
+    Node name                                         Used Cores  Total Cores       
+    --------------------------------------------------------------------------------
+    long@d16copt030.crc.nd.edu                                32  32                  
+    Jobs on node: 1
+        Job ID              Job Name            Num Cores       
+        111111                  Job               32        
+
+./uge_check.py -d -v (Visually represent the Debug Queue)
+
+                                                debug Queue                                             
+    ----------------------------------------------------------------------------------------------------
+    Total Cores:                                      224                                               
+    Used Cores:                                       16                                                
+    Free Cores:                                       208                                               
+    Disabled Cores:                                   16                                                
+    Total Nodes:                                      30                                                
+    ----------------------------------------------------------------------------------------------------
+                         [0] = Open Core    [~] = Used Core    [#] = Disabled Core                      
+
+    [O][O][O][O][O][O][O][O][~][~][~][~][~][~][~][~][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][~][~][~][~][~][~][~][~][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O][O]
+    [O][O][O][O][O][O][O][O][O][O][O][O][O][O][#][#][#][#][#][#][#][#][#][#][#][#][#][#][#][#]
+
+    ----------------------------------------------------------------------------------------------------
