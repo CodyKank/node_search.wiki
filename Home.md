@@ -1,6 +1,6 @@
 ##uge_check##
 
-* uge_check.py allows a user, while on the CRC's front end(or your own if you cloned it) and view information otherwise not easily obtained/ugly.
+* uge_check.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
 
 * Some examples are:
 
