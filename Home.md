@@ -1,11 +1,11 @@
-##uge_check##
+##node_search##
 
-* uge_check.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
+* node_search.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
 
 * Some examples are:
 
 
-./uge_check.py -l (displays information on the general_access Long Queue)
+./node_search.py -l (displays information on the general_access Long Queue)
     
     general_access                                                                  
     --------------------------------------------------------------------------------
@@ -19,7 +19,7 @@
     Disabled Nodes:                         26                                      
     Empty Nodes:                            2
  
-./uge_check.py -d (displays information on the Debug Queue)
+./node_search.py -d (displays information on the Debug Queue)
 
     debug                                                                           
     --------------------------------------------------------------------------------
@@ -33,7 +33,7 @@
     Disabled Nodes:                         2                                       
     Empty Nodes:                            26  
 
-./uge_check.py -u johndoe33 (displays information on John Doe)
+./node_search.py -u johndoe33 (displays information on John Doe)
 
     Job information for johndoe33.    Total Jobs: 2
 
@@ -51,7 +51,7 @@
         Job ID              Job Name            Num Cores       
         111111                  Job               32        
 
-./uge_check.py -d -v (Visually represent the Debug Queue)
+./node_search.py -d -v (Visually represent the Debug Queue)
 
                                                 debug Queue                                             
     ----------------------------------------------------------------------------------------------------
