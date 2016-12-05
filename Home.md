@@ -35,21 +35,41 @@
 
 ./node_search.py -u johndoe33 (displays information on John Doe)
 
-    Job information for johndoe33.    Total Jobs: 2
-
+    Job information for JohnDoe33.    Total Jobs: 2
+    
     Node name                                         Used Cores  Total Cores       
     --------------------------------------------------------------------------------
-    long@d16copt001.crc.nd.edu                                32  32                  
+    long@d16copt027.crc.nd.edu                                16  32                  
     Jobs on node: 1
-        Job ID              Job Name            Num Cores       
-         11111                  Job                  32                  
-
+        Job ID              Job Name            Num Cores           MAX Memory Used
+        555553                  JohName               16                      3.348G              
+    
     Node name                                         Used Cores  Total Cores       
     --------------------------------------------------------------------------------
-    long@d16copt030.crc.nd.edu                                32  32                  
+    long@d16copt028.crc.nd.edu                                32  32                  
     Jobs on node: 1
-        Job ID              Job Name            Num Cores       
-        111111                  Job               32        
+        Job ID              Job Name            Num Cores           MAX Memory Used
+        555554                  JobName                32                      64.121G             
+    
+    ################################################################################
+                                  JohnDoe33's pending jobs:                               
+    ################################################################################
+        555555 0.57631 JobName   JohnDoe33          qw    12/02/2016 22:08:29    32       
+
+
+./node_search.py -uf JohnDoe33 (Show which host groups JohnDoe33 has access to)
+
+    Host-group info pertaining to JohnDoe33:
+    --------------------------------------------------------------------------------
+    User belongs to the following user-lists:
+    @DoeHostGroup
+    
+    User has access to the following host-groups:
+    @DoeHostGroup
+    @dqcneh
+    @general_access
+    --------------------------------------------------------------------------------
+
 
 ./node_search.py -d -v (Visually represent the Debug Queue)
 
