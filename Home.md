@@ -54,7 +54,7 @@
         55556                  JobName                32                  64.121G             
     User Jobs on node: 1
     ----
-    JohnDoe33's Total Running Jobs: 5
+    JohnDoe33's Total Running Jobs: 2
            
     ################################################################################
                                   JohnDoe33's pending jobs:                               
