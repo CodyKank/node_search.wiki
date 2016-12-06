@@ -2,7 +2,10 @@
 
 * node_search.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
 
-* Some examples are:
+* Some examples are (Not every use is displayed, check man page):
+
+***
+
 
 
 ./node_search.py -l (displays information on the general_access Long Queue)
@@ -35,26 +38,28 @@
 
 ./node_search.py -u johndoe33 (displays information on John Doe)
 
-    Job information for JohnDoe33.    Total Jobs: 2
+    Job information for JohnDoe33.
     
     Node name                                         Used Cores  Total Cores       
     --------------------------------------------------------------------------------
-    long@d16copt027.crc.nd.edu                                16  32                  
-    Jobs on node: 1
-        Job ID              Job Name            Num Cores           MAX Memory Used
-        555553                  JohName               16                      3.348G              
+    long@d16copt026.crc.nd.edu                                32  32                  
+        Job ID              Job Name            Num Cores           MAX Memory Used 
+        55555                  JobName                32                  67.123G             
+    User Jobs on node: 1
     
     Node name                                         Used Cores  Total Cores       
     --------------------------------------------------------------------------------
     long@d16copt028.crc.nd.edu                                32  32                  
-    Jobs on node: 1
         Job ID              Job Name            Num Cores           MAX Memory Used
-        555554                  JobName                32                      64.121G             
-    
+        55556                  JobName                32                  64.121G             
+    User Jobs on node: 1
+    ----
+    JohnDoe33's Total Running Jobs: 5
+           
     ################################################################################
                                   JohnDoe33's pending jobs:                               
     ################################################################################
-        555555 0.57631 JobName   JohnDoe33          qw    12/02/2016 22:08:29    32       
+        555557 0.57631 JobName   JohnDoe33          qw    12/02/2016 22:08:29    32       
 
 
 ./node_search.py -uf JohnDoe33 (Show which host groups JohnDoe33 has access to)
