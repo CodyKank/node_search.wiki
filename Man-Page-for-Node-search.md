@@ -1,3 +1,9 @@
+# Man Page
+###
+Click once on the highlighted area, then you can use the arrow keys to move around the man page.
+<br>
+
+
     man(1)                       node_search man page                       man(1)
 
     NAME
