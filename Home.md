@@ -1,26 +1,20 @@
-##node_search##
-
+# node_search
 * node_search.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
 
-* Some examples are (Not every use is displayed, check man page):
-
-***
-
-
-
-./node_search.py -l (displays information on the general_access Long Queue)
-    
+* Not every use is displayed. Check the man page for more details.
+./node_search.py -l (displays information on the General_Access host-group)
     general_access                                                                  
     --------------------------------------------------------------------------------
-    Total Cores:                            2832                                    
-    Used Cores:                             2792                                    
-    Free Cores:                             40                                      
-    Disabled Cores:                         312                                     
-    
-    Total Nodes:                            262                                     
-    Used Nodes:                             260                                     
-    Disabled Nodes:                         26                                      
-    Empty Nodes:                            2
+    Total Cores:                            4008                                    
+    Used Cores:                             3986                                    
+    Free Cores:                             22                                      
+    Disabed/Error Cores:                    0                                       
+
+    Total Nodes:                            167                                     
+    Used Nodes:                             167                                     
+    Disabled/Error Nodes:                   0                                       
+    Empty Nodes:
+
  
 ./node_search.py -d (displays information on the Debug Queue)
 
