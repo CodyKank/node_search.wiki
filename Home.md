@@ -2,7 +2,13 @@
 * node_search.py allows a user, while on the CRC's front end(or your own if you cloned it) to view information otherwise not easily obtained/ugly.
 
 * Not every use is displayed. Check the man page for more details.
+
+
+Below are example outputs of using node_search
+
+
 ./node_search.py -l (displays information on the General_Access host-group)
+
     general_access                                                                  
     --------------------------------------------------------------------------------
     Total Cores:                            4008                                    
